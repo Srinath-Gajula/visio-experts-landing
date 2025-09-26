@@ -1,9 +1,9 @@
-// Navbar toggle
+// NNavbar toggle (mobile menu)
 navToggle.addEventListener("click", () => {
   navLinks.classList.toggle("open");
 });
 
-// Professionals slider
+// Professionals slider (carousel)
 const profSlider = document.getElementById("profSlider");
 function profScroll(dir = 1) {
   if (!profSlider) return;
@@ -12,6 +12,7 @@ function profScroll(dir = 1) {
 }
 document.querySelector(".prof-controls .next")?.addEventListener("click", () => profScroll(1));
 document.querySelector(".prof-controls .prev")?.addEventListener("click", () => profScroll(-1));
+
 
 // Testimonials slider
 const testSlider = document.getElementById("testSlider");
